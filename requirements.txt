@@ -1,0 +1,15 @@
+streamlit>=1.32.0
+google-genai>=0.8.0
+gtts>=2.5.0
+SpeechRecognition>=3.10.0
+pydub>=0.25.1
+streamlit-audiorecorder>=0.0.6
+requests>=2.31.0
+Pillow>=10.0.0
+python-dotenv>=1.0.0
+transformers>=4.40.0
+sentencepiece>=0.2.0
+sacremoses>=0.1.1
+torch>=2.0.0
+numpy>=1.24.0
+groq>=0.4.0
